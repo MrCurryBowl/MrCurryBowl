@@ -1,0 +1,24 @@
+{
+  "name": "greenhouse-ai-audit-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Audits a company's Greenhouse account for AI-related hiring integrations (Illinois HB 3773 / California FEHA/CCPA compliance).",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --runInBand"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.9.1",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.1.0",
+    "undici": "^6.21.1"
+  }
+}
